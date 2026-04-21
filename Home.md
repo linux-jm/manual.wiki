@@ -7,41 +7,26 @@
 
 ## はじめに
 
-<div class="toctree" maxdepth="1">
-
-basic_info.rst
-
-</div>
+ * [[一般情報]]
 
 ## 翻訳ガイド
 
-<div class="toctree" maxdepth="1">
-
-translation_guideline.rst translation_procedure.rst
-translation_update.rst LDP_man-pages.rst GNU_coreutils.rst
-translation_pod.rst mail_format.rst JM_man_view.rst
-
-</div>
+ * [[翻訳の指針]]
+ * [[翻訳作業の流れ]]
+ * [[翻訳更新方法]]
+ * [[LDP man-pages 翻訳ガイド]]
+ * [[GNU coreutils 翻訳ガイド]]
 
 ## 管理ガイド
 
-<div class="toctree" maxdepth="1">
-
-git_repository.rst upstream_update.rst sysadmin/transproc_cheatsheet.rst
-LDP_man-pages_update.rst GNU_coreutils_update.rst translation_list.rst
-jmpost_import.rst
-
-</div>
+ * [[リポジトリの構成]]
+ * [[オリジナル更新方法]]
+ * [[翻訳手順チートシート]]
+ * [[LDP man-pages 管理ガイド]]
+ * [[GNU coreutils 管理ガイド]]
+ * [[translation_list の書式]]
 
 ## 翻訳作業状況
 
-- [パッケージ全般](/INDEX/progress.html)
-- [LDP man-pages](/LDP_untrans.html)
-
-## このドキュメントについて
-
-<div class="toctree" maxdepth="1">
-
-document_help.rst
-
-</div>
+- [パッケージ全般](https://linuxjm.sourceforge.io/INDEX/progress.html)
+- [LDP man-pages](https://linuxjm.sourceforge.io/LDP_untrans.html)
