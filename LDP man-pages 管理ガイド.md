@@ -168,20 +168,11 @@ $ make upgrade
 2.  新しい原文を `original` 以下にコピーする。
 3.  `original` 以下を git で stage する。
 
-<div class="warning">
-
-<div class="title">
-
-Warning
-
-</div>
-
-git のバージョンによっては `git2upd`
-が期待通り動作しない場合があるため、 以下の 4. 以降は現在 Makefile
-でコメントアウトしている。 `upstream_update` の `git2upd`
-に関する注意を考慮した上で、 以下を手動で実行すること。
-
-</div>
+> [!WARNING]
+> git のバージョンによっては `git2upd`
+> が期待通り動作しない場合があるため、 以下の 4. 以降は現在 Makefile
+> でコメントアウトしている。 `upstream_update` の `git2upd`
+> に関する注意を考慮した上で、 以下を手動で実行すること。
 
 4.  `translation_list` の更新
 
@@ -247,18 +238,9 @@ $ git commit -m "LDP: Update release pages based on LDP N.MM release"
 
 ## perkamon について
 
-<div class="note">
-
-<div class="title">
-
-Note
-
-</div>
-
-このセクションの内容は過去の覚書です。 perkamon の Makefile の内容は
-manual/LDP_man-pages/Makefile に統合されました。
-
-</div>
+> [!NOTE]
+> このセクションの内容は過去の覚書です。 perkamon の Makefile の内容は
+> manual/LDP_man-pages/Makefile に統合されました。
 
 perkamon は LDP man-pages の po4a への変換を支援するスクリプトです。
 

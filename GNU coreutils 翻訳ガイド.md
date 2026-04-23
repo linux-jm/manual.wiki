@@ -51,17 +51,8 @@ $ make
 
 ### 翻訳校正
 
-<div class="warning">
-
-<div class="title">
-
-Warning
-
-</div>
-
-暫定ルールです。方法が定まってきたらここに反映しましょう。
-
-</div>
+> [!WARNING]
+> 暫定ルールです。方法が定まってきたらここに反映しましょう。
 
 以下をメーリングリストに投稿します。
 
@@ -88,22 +79,13 @@ Project](http://translationproject.org/team/ja.html) で
 `make` の中で、 `source/po/ja.po` は `ja.po/ja.po.<VERSION>`
 へのシンボリックリンク になっているため、上記のコピーは不要です。
 
-<div class="note">
-
-<div class="title">
-
-Note
-
-</div>
-
-なお、 `ja.po` に変更を行った場合は、基本的に [Translation
-Project](http://translationproject.org/team/ja.html)
-に反映するのが筋だと思います。これにより、次回以降の GNU coreutils
-のリリースに変更が反映されます。
-ただし、今のリリースバージョンへの反映はできないため、 JM リポジトリで
-`ja.po/ja.po.<VERSION>` を管理するのは 一定程度意味があると思われる。
-
-</div>
+> [!NOTE]
+> なお、 `ja.po` に変更を行った場合は、基本的に
+> [Translation Project](http://translationproject.org/team/ja.html)
+> に反映するのが筋だと思います。これにより、次回以降の GNU coreutils
+> のリリースに変更が反映されます。
+> ただし、今のリリースバージョンへの反映はできないため、 JM リポジトリで
+> `ja.po/ja.po.<VERSION>` を管理するのは 一定程度意味があると思われる。
 
 ### help2man.ja/\*.x
 

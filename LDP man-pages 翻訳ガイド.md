@@ -13,23 +13,14 @@ po4a を利用しているので、インストールしておきます。 以�
 $ apt-get install po4a
 ```
 
-<div class="note">
-
-<div class="title">
-
-Note
-
-</div>
-
-po4a のバージョンにより roff
-マクロの認識や文字列抽出方法に違いがあることを
-確認しています。以下の環境で動作を確認しています (2021年3月時点)。
-
-- po4a 0.57 (Ubuntu 20.04 focal)
-- po4a 0.55 (Debian 10 buster)
-- po4a 0.52 (Ubuntu 18.04 focal/openSUSE 15.3)
-
-</div>
+> [!NOTE]
+> po4a のバージョンにより roff
+> マクロの認識や文字列抽出方法に違いがあることを
+> 確認しています。以下の環境で動作を確認しています (2021年3月時点)。
+>
+> - po4a 0.57 (Ubuntu 20.04 focal)
+> - po4a 0.55 (Debian 10 buster)
+> - po4a 0.52 (Ubuntu 18.04 focal/openSUSE 15.3)
 
 翻訳更新の動作確認を行っておきます。
 全ファイルを処理するので多少時間がかかります (2〜3分くらい)。
@@ -173,18 +164,9 @@ ja.po の diff は以下のコマンドで取得できます。 time の ja.po
 git diff po4a/time/po/ja.po
 ```
 
-<div class="note">
-
-<div class="title">
-
-Note
-
-</div>
-
-レビュー方法は改善の余地がいろいろあると思います。
-たとえば、プルリクエストを使うなど。
-
-</div>
+> [!NOTE]
+> レビュー方法は改善の余地がいろいろあると思います。
+> たとえば、プルリクエストを使うなど。
 
 ### リリース
 

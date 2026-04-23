@@ -53,19 +53,10 @@ $ ../../admin/upd_tl.perl translation_list upd.txt <VERSION>
 $ mv translation_list.<VERSION> translation_list
 ```
 
-<div class="warning">
-
-<div class="title">
-
-Warning
-
-</div>
-
-git のバージョンによっては `git2upd` が期待通り動作しない場合がある。
-`upstream_update` の `git2upd` に関する注意を参照し、 必要な場合は
-`git status` の出力を加工すること。
-
-</div>
+> [!WARNING]
+> git のバージョンによっては `git2upd` が期待通り動作しない場合がある。
+> `upstream_update` の `git2upd` に関する注意を参照し、 必要な場合は
+> `git status` の出力を加工すること。
 
 ### (4) マニュアル生成の動作確認
 
