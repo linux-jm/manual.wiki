@@ -1,5 +1,8 @@
 # GNU coreutils 翻訳ガイド
 
+> [!WARNING]
+> この文書はOSDN時代に作成されたものです。現状を反映していない場合があります。
+
 ## 準備
 
 `help2man` と `help2man`

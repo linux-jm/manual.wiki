@@ -1,5 +1,8 @@
 # GNU coreutils 管理ガイド
 
+> [!WARNING]
+> この文書はOSDN時代に作成されたものです。現状を反映していない場合があります。
+
 ## 準備
 
 `翻訳ガイド <coreutils_preparation>` を参照してください。
