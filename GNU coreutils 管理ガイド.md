@@ -5,7 +5,7 @@
 
 ## 準備
 
-`翻訳ガイド <coreutils_preparation>` を参照してください。
+[[GNU coreutils 翻訳ガイド]] を参照してください。
 
 ## 原文の更新
 
