@@ -1,0 +1,2 @@
+# AIを含む機械翻訳の利用
+linuxjm で使用が可能な、AIを含む機械翻訳システムについては、2026年10月18日現在、NICT が公開している「[みんなの自動翻訳＠TexTra®](https://textra.nict.go.jp/)」(以下textra) を使用してください。textra は、その[利用規約](https://mt-auto-minhon-mlt.ucri.jgn-x.jp/content/policy/) により、オープンソースの文書においては、制限なく利用が可能となっているためです。
