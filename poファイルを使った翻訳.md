@@ -39,10 +39,10 @@ linuxjm では、roff マニュアルを一旦 GNU gettext が使う po 形式�
 
 　まず、スクリプトに対する設定ファイル def.mk を、カレントディレクトリ(=wsdd ディレクトリ) 直下に翻訳対象のソフトウェアに合わせて作成します。wsdd の場合、内容は以下の通りです。
 
-`PACKAGE_NAME    = wsdd`
-`PACKAGE_VERSION = 0.9`
-`PACKAGE_DATE    = 2025/06/02`
-`man_numbers     = 8`
+`PACKAGE_NAME    = wsdd
+ PACKAGE_VERSION = 0.9
+ PACKAGE_DATE    = 2025/06/02
+ man_numbers     = 8`
 
 次に環境設定用スクリプト genmancfg.sh を
 
