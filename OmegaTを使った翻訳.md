@@ -56,7 +56,7 @@ https://hackmd.io/xL4ee8XjRrmuvRYzBhl08Q
 
 いよいよ翻訳作業です。
 新規に原文ファイルを追加した場合、OmegaT の編集ペインには、文(文節)単位に原文が表示されます(図 omegat-001)。
-<img width="1554" height="1893" alt="omegat-101" src="https://github.com/user-attachments/assets/c557f276-359a-4207-bdb4-e57d135c47d4" />
+<img width="780" height="950" alt="omegat-101" src="https://github.com/user-attachments/assets/c557f276-359a-4207-bdb4-e57d135c47d4" />
 
 図 omegat-101
 
