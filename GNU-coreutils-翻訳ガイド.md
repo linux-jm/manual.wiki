@@ -8,7 +8,9 @@ GNU coreutils の翻訳方法は他のソフトウェアの翻訳方法とは異
 ## GNU coreutils の man ファイル生成方法
 
 GNU coreutils の man ファイルは、他のソフトウェアに付属の man ファイルとは異なり、あらかじめ別途用意されているファイルではありません。GNU coreutils が提供する各プログラム (cat だとか、chown だとか) のヘルプメッセージ (--help で表示されるもの) を help2man というプログラムを使って man 形式のファイルにしています。さらに正確に言うと、coreutils.info というファイルが大元のファイルです。そのファイルを変換することで最終的に man ファイルが生成されます。従って、coreutils.info ファイルを訳し、そこから日本語マニュアルを生成するのが本来のやり方とは言えます。
+
 しかし、Linux 関連のマニュアル翻訳は、Translation Project https://translationproject.org/html/welcome.html というグループがあり、こちらで種々の翻訳作業を行っています。 coreutils に関しても、coreutils のメッセージカタログをベースに翻訳を行っています。従って、翻訳作業は Translation Project 側で行うことが全体として一番作業が少なくて済みます。
+
 linuxjm では、Web ページに日本語訳を掲載したり、日本語マニュアルをパッケージングして配布することが作業の大半となります。
 
 なお、translation project における coreutils メッセージカタログの翻訳については、 linuxjm プロジェクト範囲外ですので、詳細は translation project 側での情報を参照してください。
@@ -24,8 +26,9 @@ coreutils ソースのダウンロードとコンパイル
 
 ### help2man の準備
 
-coreutils の日本語マニュアルを生成するには、help2man というプログラムが必要です。このプログラムは各ディストリビューションに含まれていますし、coreutils パッケージにも含まれています。ディストリビューションに含まれているもの、coreutils バージョン 9.11 までに含まれているものは、大多数がバージョン 1.49.3 です。coreutils バージョン 9.12 には バージョン 1.50.1 の help2man が含まれています。しかし、これらのバージョンは日本語マニュアルを生成するためには<strong>使えません</strong>。英語以外の言語の処理に問題があり、正しい結果が生成されないからです。
-そこで、linuxjm では修正した help2man をバージョン 1.49.3A として提供しています。まずは、linuxjm の github からこのバージョンをダウンロードしてください。そして、configure を実行してコンパイル、インストールしてください。インストール先は既定値の /usr/local/ 配下にしてください。
+coreutils の日本語マニュアルを生成するには、help2man というプログラムが必要です。このプログラムは各ディストリビューションに含まれていますし、coreutils パッケージにも含まれています。ディストリビューションに含まれているもの、coreutils バージョン 9.11 までに含まれているものは、大多数がバージョン 1.49.3 です。coreutils バージョン 9.12 には バージョン 1.50.1 の help2man が含まれています。しかし、これらのバージョンは日本語マニュアルを生成するためには<strong>使えません</strong>。英語以外の言語の処理に問題があり、正しい結果が生成されません。
+
+そこで、linuxjm では修正した help2man をバージョン 1.49.3B として提供しています。まずは、linuxjm の github からこのバージョンをダウンロードしてください。そして、configure を実行してコンパイル、インストールしてください。インストール先は既定値の /usr/local/ 配下にしてください。これは、2026/11 現在の Makefile の一部で、help2man が /usr/local/bin/ にあることを前提にしているからです。
 
 ## poファイルの入手と修正
 
@@ -38,10 +41,15 @@ translation project で翻訳されている最新版のメッセージカタロ
 
 coreutils 日本語マニュアルの生成は、GNU_coreutils ディレクトリ直下にある、Makefile でほとんどの作業が行えます。
 
-coreutils のオリジナルは https://www.gnu.org/software/coreutils/ からたどれる https://www.gnu.org/prep/ftp.html から、適切なミラーサイトを使ってダウンロードできます。
-ダウンロードしたら、適切な場所で解凍しておきます。
-次に、ダウンロードした、translation project からの(必要に応じて修正した) ja.po ファイルを coreutils にある ja.po ディレクトリにコピーします。この時、ファイル名の末尾に、翻訳対象 coreutils のバージョン番号 (たとえば 9.12) を付加します。
+まず、ダウンロードした、translation project からの(必要に応じて修正した) ja.po ファイルを coreutils にある ja.po ディレクトリにコピーします。この時、ファイル名の末尾に、翻訳対象 coreutils のバージョン番号 (たとえば 9.12) を付加します。さらに、help2man.ja/translate.txt ファイルの中に書いてある日付と coreutils のバージョンを修正します。
+
 次に、Makefile の 2行目にある翻訳対象 coreutils のバージョン番号を指定します。そして、make を実行すると、coreutlis の指定バージョンのダウンロード、コンパイル、help2man を使った日本語マニュアルの作成を一気に行えます。
+
+生成されたマニュアルは、help2man.jp 配下に格納されています。 と draft ディレクトリ配下に格納されます。
+
+#### 翻訳結果の修正
+
+基本的に、translation project から入手した ja.po が最新版であれば、修正する点はありません。念のため、help2man.ja 配下に生成されたマニュアルを man -l コマンドなどで確認します。問題があれば、ja.po 配下にある ja.po.バージョン ファイルを修正します。
 
 以下は旧バージョンの一部です。
 
