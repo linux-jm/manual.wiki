@@ -171,11 +171,7 @@ $ make upgrade
 2.  新しい原文を `original` 以下にコピーする。
 3.  `original` 以下を git で stage する。
 
-> [!WARNING]
-> git のバージョンによっては `git2upd`
-> が期待通り動作しない場合があるため、 以下の 4. 以降は現在 Makefile
-> でコメントアウトしている。 `upstream_update` の `git2upd`
-> に関する注意を考慮した上で、 以下を手動で実行すること。
+(ここに記されていた、`git2upd`の問題は修正済み)
 
 4.  `translation_list` の更新
 
